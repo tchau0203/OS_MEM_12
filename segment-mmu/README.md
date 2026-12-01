@@ -56,7 +56,8 @@ segment-mmu/
 | `src/main.cpp` | Chứa hàm main và menu điều khiển chương trình. |
 | `src/mmu.cpp` | Thực hiện quá trình dịch địa chỉ logic sang địa chỉ vật lý. |
 | `src/segment_table.cpp` | Quản lý và kiểm tra bảng phân đoạn. |
-| `tests/test_main.cpp` | Chứa các trường hợp kiểm thử chương trình. |
+| `tests/test.cpp` | Chứa các trường hợp kiểm thử chương trình. |
+| `tests/cases.txt` | Chứa danh sách các kịch bản test case và dữ liệu đầu vào/kỳ vọng cho quá trình kiểm thử tự động. |
 | `CMakeLists.txt` | Cấu hình quá trình biên dịch bằng CMake. |
 
 ## 4. Công nghệ sử dụng
